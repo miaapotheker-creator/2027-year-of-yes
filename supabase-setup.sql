@@ -6,6 +6,7 @@ create table if not exists public.planner_items (
   primary key (user_id, item_key)
 );
 alter table public.planner_items add column if not exists sort_order integer not null default 0;
+alter table public.planner_items add column if not exists due_date date;
 alter table public.planner_items enable row level security;
 create policy "Users can view their own planner items" on public.planner_items for select using (auth.uid() = user_id);
 create policy "Users can add their own planner items" on public.planner_items for insert with check (auth.uid() = user_id);
