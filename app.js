@@ -1,8 +1,9 @@
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 // Add your Supabase project values here after creating the free project.
 const SUPABASE_URL = 'https://qjmmtvkthrfkwstnaftz.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_fRTZCnNd0jZIqnwGtuzL8w_mxMpBbw-';
 const cloudEnabled = SUPABASE_URL.startsWith('http') && SUPABASE_ANON_KEY !== 'YOUR_SUPABASE_ANON_KEY';
-const supabaseClient = cloudEnabled ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+const supabaseClient = cloudEnabled ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 let currentUser = null;
 let authMode = 'login';
 
