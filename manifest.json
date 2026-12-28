@@ -1,0 +1,18 @@
+{
+  "name": "Mia's 2027 Year of Yes",
+  "short_name": "Year of Yes",
+  "description": "Mia's interactive 2027 year planner and reflection journal.",
+  "start_url": "./?installed=1",
+  "display": "standalone",
+  "background_color": "#f6f0e8",
+  "theme_color": "#20211f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
