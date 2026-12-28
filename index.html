@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f0e8" />
+  <title>2027 Year of Yes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow">MIA'S 2027</div>
+      <h1>The year of<br><em>yes.</em></h1>
+      <p>A year of big adventures, little traditions, and stories worth remembering.</p>
+      <div class="hero-bottom"><span id="progressText">0 of 0 complete</span><span>2027</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+    </header>
+
+    <section class="account-panel" id="accountPanel">
+      <div class="account-copy"><strong id="accountTitle">Sync your year everywhere</strong><span id="accountStatus">Create an account to access your plans on your phone and laptop.</span></div>
+      <div class="account-actions" id="accountActions"><button class="account-button" id="showLogin">Log in</button><button class="account-button primary" id="showSignup">Create account</button></div>
+    </section>
+    <form class="auth-form hidden" id="authForm"><input id="emailInput" type="email" placeholder="Email address" required /><input id="passwordInput" type="password" placeholder="Password" minlength="6" required /><button class="account-button primary" id="authSubmit" type="submit">Log in</button><button class="text-button" id="cancelAuth" type="button">Cancel</button><small id="authMessage"></small></form>
+
+    <section class="quick-actions">
+      <button class="action active" data-view="months"><span>✦</span>Year plan</button>
+      <button class="action" data-view="book"><span>◷</span>Book it</button>
+      <button class="action" data-view="ideas"><span>♡</span>Ideas</button>
+    </section>
+
+    <section id="monthsView" class="view"></section>
+    <section id="bookView" class="view hidden"></section>
+    <section id="ideasView" class="view hidden"></section>
+
+    <footer>Tap any plan to mark it complete · Your progress saves automatically</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
