@@ -31,5 +31,6 @@ create table if not exists public.planner_reflections (
   photo_data text,
   updated_at timestamptz not null default now()
 );
+alter table public.planner_reflections add column if not exists event_date date;
 alter table public.planner_reflections enable row level security;
 create policy "Users can manage their own planner reflections" on public.planner_reflections for all using (auth.uid() = user_id) with check (auth.uid() = user_id);
